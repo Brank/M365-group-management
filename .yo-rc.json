@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.0",
+    "sdksVersions": {},
+    "version": "1.22.2",
+    "libraryName": "m-365-group-management",
+    "libraryId": "3055bef5-c748-4e31-a906-fcad1a606874",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "m-365-group-management",
+    "solutionShortDescription": "m-365-group-management description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

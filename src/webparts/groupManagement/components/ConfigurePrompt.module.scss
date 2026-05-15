@@ -1,0 +1,37 @@
+.container {
+  background: linear-gradient(90deg, #ffffff 0%, #f8f8f8 100%);
+  border: 1px solid #e1dfdd;
+  border-radius: 6px;
+  padding: 18px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+}
+
+.icon {
+  font-size: 36px;
+  color: #323130;
+  margin-right: 12px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+}
+
+.heading {
+  font-size: 16px;
+  font-weight: 600;
+  color: #323130;
+  margin-bottom: 6px;
+}
+
+.subText {
+  font-size: 13px;
+  color: #605e5c;
+  max-width: 420px;
+}
+
+.buttonWrapper {
+  margin-top: 12px;
+}
